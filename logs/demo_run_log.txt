@@ -1,0 +1,14 @@
+[2025-11-22T09:37:38.497Z] ACTION: Ana sayfa açıldı. | ELEMENT: body | COORDS: N/A
+[2025-11-22T09:37:41.168Z] ACTION: Hasta paneline geçiyorum. | ELEMENT: button[onclick="showTab('patient')"] | COORDS: x: 500, y: 175
+[2025-11-22T09:37:44.381Z] ACTION: Doktor listesinden seçim yapıyorum. | ELEMENT: #patientDoctorSelect | COORDS: x: 640, y: 308
+[2025-11-22T09:37:47.673Z] ACTION: Randevu tarihini belirliyorum. | ELEMENT: #patientDate | COORDS: x: 640, y: 384
+[2025-11-22T09:37:51.084Z] ACTION: Randevu saatini giriyorum. | ELEMENT: #patientTime | COORDS: x: 640, y: 462
+[2025-11-22T09:37:54.459Z] ACTION: Randevu al butonuna tıklıyorum. | ELEMENT: button[type="submit"] | COORDS: x: 640, y: 514
+[2025-11-22T09:37:54.564Z] ACTION: Randevu başarıyla oluşturuldu. | ELEMENT: form | COORDS: N/A
+[2025-11-22T09:37:57.213Z] ACTION: Randevumun listeye eklendiğini görüyorum. | ELEMENT: #patientAppointmentsList | COORDS: x: 632, y: 668
+[2025-11-22T09:37:59.883Z] ACTION: Doktor paneline geçiş yapıyorum. | ELEMENT: button[onclick="showTab('doctor')"] | COORDS: x: 624, y: 175
+[2025-11-22T09:38:03.159Z] ACTION: Bugünkü randevuları listeliyorum. | ELEMENT: button[onclick="loadDoctorAppointments()"] | COORDS: x: 640, y: 435
+[2025-11-22T09:38:03.616Z] ACTION: Doktor panelinde hasta randevusunu görüntülüyorum. | ELEMENT: #doctorAppointmentsList | COORDS: N/A
+[2025-11-22T09:38:06.263Z] ACTION: Yönetici paneline geçiyorum. | ELEMENT: button[onclick="showTab('admin')"] | COORDS: x: 773, y: 175
+[2025-11-22T09:38:09.563Z] ACTION: Genel raporu oluşturuyorum. | ELEMENT: button[onclick="loadReports()"] | COORDS: x: 640, y: 435
+[2025-11-22T09:38:09.694Z] ACTION: Rapor başarıyla oluşturuldu, toplam randevu sayısı görüntüleniyor. | ELEMENT: #reportResults | COORDS: N/A

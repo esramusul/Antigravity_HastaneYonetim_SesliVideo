@@ -1,0 +1,14 @@
+{
+    "name": "hospital_system",
+    "version": "1.0.0",
+    "scripts": {
+        "demo:pipeline": "node scripts/run_demo_pipeline.js",
+        "demo:voice": "node scripts/generate_voiceover.js",
+        "demo:merge": "node scripts/merge_video_audio.js"
+    },
+    "dependencies": {
+        "cypress": "^13.0.0",
+        "ffmpeg-static": "^5.0.0",
+        "http-server": "^14.0.0"
+    }
+}
